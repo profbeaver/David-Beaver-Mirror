@@ -5,7 +5,7 @@ Also writes about.html, news.html and cv.html in the same directory.
 Run build_cv.py after this script to regenerate the downloadable CV.
 Requires PyYAML (build time only). No JavaScript or network dependency for reading the list.
 """
-import html, sys, json, os
+import html, sys, json, os, re
 from pathlib import Path
 from urllib.parse import urlparse
 import yaml
@@ -214,6 +214,8 @@ person={"@context":"https://schema.org","@type":"Person","@id":base+"#david-beav
 pages=['index.html','publications.html','about.html','news.html','cv.html']
 for name in pages:
     f=output.with_name(name); markup=nav_links(f.read_text())
+    # Keep readers on the site when opening publisher, archive, and other external links.
+    markup=re.sub(r'(<a\b[^>]*\bhref="https?://[^"]+"[^>]*)(>)',r'\1 target="_blank" rel="noopener noreferrer"\2',markup)
     canonical=base+('' if name=='index.html' else name)
     seo=f'<link rel="canonical" href="{ESC(canonical)}"><meta property="og:url" content="{ESC(canonical)}">'
     if name in ['index.html','about.html']:
