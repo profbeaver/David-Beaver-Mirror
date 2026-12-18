@@ -1,36 +1,92 @@
-- title: "Is there a superlative rabbit in the ordinal hat? A study of ordinals vs. degree modifiers in nested definites"
+- type: article
+  title: 'Strategic Dialogue Assessment: The Crooked Path to Innocence'
   authors:
-    - Elizabeth Coppock
-    - David Beaver
-    - Wilder Perkins
-    - Emily Richardson
+  - Anshun Asher Zheng
+  - Junyi Jessy Li
+  - David I. Beaver
+  year: 2026
+  journal: Dialogue & Discourse
+  volume: '17'
+  pages: 1–53
+  doi: 10.5210/dad.2026.101
+  link: https://aclanthology.org/2026.dnd-17.1/
+  themes:
+  - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
+  - Pragmatics
+  - Speech Acts & Assertion
+- type: preprint
+  title: 'HERO''S JOURNEY: Testing Complex Rule Induction with Text Games'
+  authors:
+  - Anshun Asher Zheng
+  - Kanishka Misra
+  - David I. Beaver
+  - Junyi Jessy Li
+  year: 2026
+  source: arXiv:2606.02556
+  link: https://arxiv.org/abs/2606.02556
+  themes:
+  - Computational & Corpus Linguistics
+  - Language Models
+- type: preprint
+  title: 'Assertion and Belief: Moore''s Paradox in Language Models'
+  authors:
+  - Anshun Asher Zheng
+  - Weili Cao
+  - Fangcong Yin
+  - David Beaver
+  - Junyi Jessy Li
+  year: 2026
+  source: arXiv:2610.25586
+  link: https://arxiv.org/abs/2610.25586
+  themes:
+  - Computational & Corpus Linguistics
+  - Language Models
+  - Speech Acts & Assertion
+  - Philosophy of Language
+- title: Is there a superlative rabbit in the ordinal hat? A study of ordinals vs. degree modifiers in nested definites
+  authors:
+  - Elizabeth Coppock
+  - David Beaver
+  - Wilder Perkins
+  - Emily Richardson
   year: 2025
-  book: "Proceedings of Experiments in Linguistic Meaning 3 (ELM 3)"
+  book: Proceedings of Experiments in Linguistic Meaning 3 (ELM 3)
   editors:
-    - Tyler Knowlton
-    - Florian Schwarz
-    - Anna Papafragou
-  publisher: "University of Pennsylvania"
-  location: "Philadelphia, PA"
-  pages: "117–129"
+  - Tyler Knowlton
+  - Florian Schwarz
+  - Anna Papafragou
+  publisher: University of Pennsylvania
+  location: Philadelphia, PA
+  pages: 117–129
   type: conference-paper
-  themes: ["Formal Semantics", "Information Structure"]
-  link: https://doi.org/10.3765/elm.3.3000  # update if final DOI differs
-- title: "Do *they* mean ‘us’? Interpreting Referring Expression variation under Intergroup Bias"
+  themes:
+  - Formal Semantics
+  - Definiteness & Uniqueness
+  - Degree & Intensification
+  - Experimental Methods
+  link: https://doi.org/10.3765/elm.3.5859
+  doi: 10.3765/elm.3.5859
+- title: Do *they* mean ‘us’? Interpreting Referring Expression variation under Intergroup Bias
   authors:
-    - Venkata S. Govindarajan
-    - Matianyu Zang
-    - Kyle Mahowald
-    - David Beaver
-    - Junyi Jessy Li
+  - Venkata S. Govindarajan
+  - Matianyu Zang
+  - Kyle Mahowald
+  - David Beaver
+  - Junyi Jessy Li
   year: 2024
-  book: "Findings of the Association for Computational Linguistics: EMNLP 2024"
-  publisher: "Association for Computational Linguistics"
-  pages: "9772–9785"
-  location: "Miami, Florida, USA"
+  book: 'Findings of the Association for Computational Linguistics: EMNLP 2024'
+  publisher: Association for Computational Linguistics
+  pages: 9772–9785
+  location: Miami, Florida, USA
   type: conference-paper
-  themes: ["Social & Political Language", "Computational & Corpus Linguistics", "Pragmatics"]
-  link: https://aclanthology.org/2024.findings-emnlp.850  # replace with confirmed if different
+  themes:
+  - Social & Political Language
+  - Intergroup Bias & Slurs
+  - Computational & Corpus Linguistics
+  - Anaphora & Reference
+  link: https://aclanthology.org/2024.findings-emnlp.571/
+  doi: 10.18653/v1/2024.findings-emnlp.571
 - type: book
   title: The Politics of Language
   authors:
@@ -41,8 +97,10 @@
   featured: true
   themes:
   - Social & Political Language
-  - Ideology
+  - Ideology & Political Discourse
   - Philosophy of Language
+  - Speech Acts & Assertion
+  link: https://press.princeton.edu/books/paperback/9780691242750/the-politics-of-language
 - type: book
   title: 'Sense and Sensitivity: How Focus Determines Meaning'
   authors:
@@ -51,9 +109,11 @@
   year: 2008
   publisher: Blackwell
   themes:
-  - Information Structure
-  - Focus
   - Formal Semantics
+  - Information Structure
+  - Focus & Topic
+  link: https://doi.org/10.1002/9781444304176
+  doi: 10.1002/9781444304176
 - type: book
   title: Presupposition and Assertion in Dynamic Semantics
   authors:
@@ -61,9 +121,10 @@
   year: 2001
   publisher: CSLI Publications
   themes:
-  - Presupposition
   - Formal Semantics
-  - Philosophy of Language
+  - Presupposition & Projection
+  - Logic & Formal Models
+  link: https://press.uchicago.edu/ucp/books/book/distributed/P/bo3639443.html
 - type: edited-volume
   title: The Construction of Meaning
   authors:
@@ -75,19 +136,21 @@
   publisher: CSLI Publications
   themes:
   - Formal Semantics
-  - Philosophy of Language
+  - Pragmatics
+  link: https://press.uchicago.edu/ucp/books/book/distributed/C/bo3635242.html
 - type: edited-volume
   title: Words, Proofs and Diagrams
   authors:
-  - David Barker-Plummer
-  - David Beaver
+  - Dave Barker-Plummer
+  - David I. Beaver
   - Johan van Benthem
   - Patrick Scotto di Luzio
   year: 2002
   publisher: CSLI Publications
   themes:
-  - Philosophy of Language
-  - Logic
+  - Logic & Formal Models
+  - Formal Semantics
+  link: https://press.uchicago.edu/ucp/books/book/distributed/W/bo3632773.html
 - type: article
   title: '“We’re running out of fuel”: When does miscommunication go unrepaired?'
   authors:
@@ -102,6 +165,7 @@
   themes:
   - Pragmatics
   - Language & Cognition
+  - Corpus & Dialogue Analysis
 - type: article
   title: Neutrality
   authors:
@@ -114,6 +178,7 @@
   pages: 165–185
   themes:
   - Social & Political Language
+  - Ideology & Political Discourse
   - Philosophy of Language
 - type: article
   title: It's not what you expected! The surprising nature of cleft alternatives in French and English
@@ -128,7 +193,10 @@
   doi: 10.3389/fpsyg.2019.01400
   themes:
   - Information Structure
+  - Clefts
+  - Focus & Topic
   - Pragmatics
+  - Experimental Methods
 - type: article
   title: Toward a Non-Ideal Philosophy of Language
   authors:
@@ -141,6 +209,7 @@
   pages: 503–547
   themes:
   - Social & Political Language
+  - Ideology & Political Discourse
   - Philosophy of Language
   link: https://cpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/7/272/files/2019/01/Beaver-Stanley-Final-Proofs-1qh2r2l.pdf
 - type: article
@@ -155,13 +224,13 @@
   issue: '3'
   pages: 495–542
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Pragmatics
   - Formal Semantics
+  - Experimental Methods
   link: https://academic.oup.com/jos/article-pdf/35/3/495/27083965/ffy007.pdf
 - type: article
-  title: 'Reproducible research in linguistics: A position statement on data citation and attribution
-    in our field'
+  title: 'Reproducible research in linguistics: A position statement on data citation and attribution in our field'
   authors:
   - Andrea L. Berez-Kroeker
   - Lauren Gawne
@@ -183,7 +252,7 @@
   issue: '1'
   pages: 1–18
   themes:
-  - Computational & Corpus Linguistics
+  - Research Methods & Resources
   link: https://www.degruyter.com/view/j/ling.2018.56.issue-1/ling-2017-0032/ling-2017-0032.xml
 - type: article
   title: 'Questions Under Discussion: Where Information Structure Meets Projective Content'
@@ -198,9 +267,11 @@
   pages: 265–284
   themes:
   - Information Structure
-  - Presupposition
+  - Questions Under Discussion
+  - Presupposition & Projection
   - Formal Semantics
   link: https://doi.org/10.1146/annurev-linguistics-011516-033952
+  doi: 10.1146/annurev-linguistics-011516-033952
 - type: article
   title: 'The Best Question: Explaining the Projection Behavior of Factives'
   authors:
@@ -214,7 +285,8 @@
   issue: '3'
   pages: 187–206
   themes:
-  - Presupposition
+  - Presupposition & Projection
+  - Questions Under Discussion
   - Formal Semantics
   link: https://www.tandfonline.com/doi/pdf/10.1080/0163853X.2016.1150660
 - type: article
@@ -240,7 +312,7 @@
   pages: 377–435
   themes:
   - Formal Semantics
-  - Definiteness
+  - Definiteness & Uniqueness
   link: https://link.springer.com/content/pdf/10.1007%2Fs10988-015-9178-8.pdf
 - type: article
   title: 'When Small Words Foretell Academic Success: The Case of College Admissions Essays'
@@ -258,6 +330,7 @@
   doi: 10.1371/journal.pone.0115844
   themes:
   - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
   - Language & Cognition
   link: https://doi.org/10.1371/journal.pone.0115844
 - type: article
@@ -270,7 +343,9 @@
   doi: 10.1093/jos/fft007
   themes:
   - Formal Semantics
-  - Focus
+  - Focus & Topic
+  - Information Structure
+  - Definiteness & Uniqueness
   link: https://doi.org/10.1093/jos/fft007
 - type: article
   title: Towards a taxonomy of projective content
@@ -285,7 +360,7 @@
   issue: '1'
   pages: 66–109
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Pragmatics
 - type: article
   title: 'Review: The Expression of Information Structure'
@@ -313,10 +388,12 @@
   themes:
   - Prosody
   - Information Structure
+  - Focus & Topic
+  - Experimental Methods
   link: https://doi.org/10.1016/j.lingua.2011.04.004
 - type: article
-  title: 'The NXT-format Switchboard Corpus: A Rich Resource for Investigating the Syntax, Semantics,
-    Pragmatics and Prosody of Dialogue'
+  title: 'The NXT-format Switchboard Corpus: A Rich Resource for Investigating the Syntax, Semantics, Pragmatics and Prosody
+    of Dialogue'
   authors:
   - Sasha Calhoun
   - Jean Carletta
@@ -329,9 +406,11 @@
   journal: Language Resources and Evaluation
   themes:
   - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
+  - Prosody
+  - Research Methods & Resources
 - type: article
-  title: 'Social Language Processing: A Framework for Analyzing the Communication of Terrorists and Authoritarian
-    Regimes'
+  title: 'Social Language Processing: A Framework for Analyzing the Communication of Terrorists and Authoritarian Regimes'
   authors:
   - Jeff Hancock
   - David Beaver
@@ -347,7 +426,9 @@
   pages: 108–132
   themes:
   - Social & Political Language
+  - Ideology & Political Discourse
   - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
   link: https://blogs.cornell.edu/socialmedialab/files/2013/12/Social-language-processing.pdf
 - type: article
   title: As brief as possible (but no briefer)
@@ -359,8 +440,9 @@
   issue: '3'
   pages: 213–228
   themes:
+  - Presupposition & Projection
   - Pragmatics
-  - Information Structure
+  - Formal Semantics
 - type: article
   title: The Optimization of Discourse Anaphora
   authors:
@@ -371,8 +453,9 @@
   issue: '1'
   pages: 3–56
   themes:
-  - Information Structure
+  - Anaphora & Reference
   - Formal Semantics
+  - Optimality & Optimization
 - type: article
   title: Five Only Pieces
   authors:
@@ -382,21 +465,23 @@
   volume: '30'
   pages: 45–64
   themes:
-  - Focus
+  - Focus & Topic
   - Formal Semantics
 - type: article
   title: 'Always and Only: Why not all Focus Sensitive Operators are Alike'
   authors:
-  - Brady Clark
   - David Beaver
+  - Brady Clark
   year: 2003
   journal: Natural Language Semantics
   volume: '11'
   issue: '4'
   pages: 323–362
   themes:
-  - Focus
+  - Focus & Topic
   - Formal Semantics
+  doi: 10.1023/A:1025542629721
+  link: https://doi.org/10.1023/A:1025542629721
 - type: article
   title: A Partial Account of Presupposition Projection
   authors:
@@ -408,8 +493,11 @@
   issue: '2'
   pages: 147–182
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
+  - Logic & Formal Models
+  doi: 10.1023/A:1008371413822
+  link: https://doi.org/10.1023/A:1008371413822
 - type: article
   title: An Infinite Number of Monkeys
   authors:
@@ -420,52 +508,65 @@
   issue: '3'
   pages: 253–270
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
+  - Logic & Formal Models
 - type: handbook-chapter
-  title: Linguistic Accommodation (Annotated Bibliography)
+  title: Linguistic Accommodation
   authors:
-  - Kristin Denlinger
   - David Beaver
+  - Kristie Denlinger
   year: 2022
   book: Oxford Bibliographies
   publisher: Oxford University Press
   themes:
+  - Presupposition & Projection
   - Pragmatics
-  - Philosophy of Language
+  doi: 10.1093/obo/9780199772810-0283
+  link: https://doi.org/10.1093/obo/9780199772810-0283
 - type: handbook-chapter
-  title: Presupposition and Negation
+  title: Negation and Presupposition
   authors:
-  - Kristin Denlinger
   - David Beaver
-  year: 2021
+  - K. Denlinger
+  year: 2020
   book: The Oxford Handbook of Negation
   publisher: Oxford University Press
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
+  pages: 369–388
+  doi: 10.1093/oxfordhb/9780198830528.013.22
+  link: https://doi.org/10.1093/oxfordhb/9780198830528.013.22
 - type: handbook-chapter
   title: Presupposition
   authors:
-  - David Beaver
+  - David I. Beaver
   - Bart Geurts
+  - Kristie Denlinger
   year: 2021
   book: Stanford Encyclopedia of Philosophy
   themes:
-  - Presupposition
+  - Presupposition & Projection
+  - Pragmatics
   - Philosophy of Language
-  - Formal Semantics
+  link: https://plato.stanford.edu/entries/presupposition/
+  notes: Substantive revision of the 2011 entry, updated in 2014.
 - type: handbook-chapter
   title: Question-based models of information structure
   authors:
-  - Laura Velleman
+  - Leah Velleman
   - David Beaver
   year: 2016
-  book: The Handbook of Information Structure
+  book: The Oxford Handbook of Information Structure
   publisher: Oxford University Press
   themes:
   - Information Structure
+  - Questions Under Discussion
   - Formal Semantics
+  pages: 86–107
+  doi: 10.1093/oxfordhb/9780199642670.013.29
+  link: https://doi.org/10.1093/oxfordhb/9780199642670.013.29
 - type: handbook-chapter
   title: Semantics
   authors:
@@ -486,8 +587,9 @@
   book: 'Semantics: An International Handbook of Natural Language Meaning, vol. 3'
   publisher: de Gruyter Mouton
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
+  - Pragmatics
 - type: handbook-chapter
   title: Presupposition
   authors:
@@ -496,7 +598,8 @@
   year: 2011
   book: Stanford Encyclopedia of Philosophy
   themes:
-  - Presupposition
+  - Presupposition & Projection
+  - Pragmatics
   - Philosophy of Language
 - type: handbook-chapter
   title: Discourse Representation Theory
@@ -507,7 +610,8 @@
   book: Stanford Encyclopedia of Philosophy
   themes:
   - Formal Semantics
-  - Philosophy of Language
+  - Logic & Formal Models
+  - Anaphora & Reference
 - type: handbook-chapter
   title: Accommodation
   authors:
@@ -517,8 +621,9 @@
   book: Oxford Handbook of Linguistic Interfaces
   publisher: Oxford University Press
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Pragmatics
+  - Optimality & Optimization
 - type: handbook-chapter
   title: Presupposition
   authors:
@@ -527,33 +632,48 @@
   book: The Handbook of Logic and Language
   publisher: Elsevier
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
-  - Philosophy of Language
 - type: conference-paper
   title: Counterfactual Probing for the Influence of Affect and Specificity on Intergroup Bias
   authors:
-  - Venkata S. Govindarajan
+  - Venkata Subrahmanyan Govindarajan
   - David Beaver
-  - Jason J. Li
+  - Kyle Mahowald
+  - Junyi Jessy Li
   year: 2023
   book: 'Findings of the Association for Computational Linguistics: ACL 2023'
   pages: 12853–12862
   themes:
   - Computational & Corpus Linguistics
+  - Language Models
   - Social & Political Language
+  - Intergroup Bias & Slurs
+  publisher: Association for Computational Linguistics
+  location: Toronto, Canada
+  doi: 10.18653/v1/2023.findings-acl.813
+  link: https://aclanthology.org/2023.findings-acl.813/
 - type: conference-paper
   title: 'How people talk about each other: Modeling Generalized Intergroup Bias and Emotion'
   authors:
-  - Venkata S. Govindarajan
-  - Jason J. Li
-  - David Beaver
+  - Venkata Subrahmanyan Govindarajan
+  - Katherine Atwell
+  - Barea Sinno
+  - Malihe Alikhani
+  - David I. Beaver
+  - Junyi Jessy Li
   year: 2023
-  book: Proceedings of the 17th Conference of the European Chapter of the ACL
+  book: Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics
   pages: 2496–2506
   themes:
   - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
   - Social & Political Language
+  - Intergroup Bias & Slurs
+  publisher: Association for Computational Linguistics
+  location: Dubrovnik, Croatia
+  doi: 10.18653/v1/2023.eacl-main.183
+  link: https://aclanthology.org/2023.eacl-main.183/
 - type: conference-paper
   title: 'Raising hell: On the hyper-projectivity of slurs'
   authors:
@@ -564,6 +684,8 @@
   pages: 1–8
   themes:
   - Social & Political Language
+  - Intergroup Bias & Slurs
+  - Presupposition & Projection
   - Pragmatics
 - type: book-chapter
   title: Beware of “Snakes”, “Invaders”, and other fighting words
@@ -576,7 +698,8 @@
   pages: 139–142
   themes:
   - Social & Political Language
-  - Philosophy of Language
+  - Ideology & Political Discourse
+  - Intergroup Bias & Slurs
 - type: conference-paper
   title: Novelty and Familiarity for Free
   authors:
@@ -587,8 +710,9 @@
   publisher: Institute for Logic, Language, and Computation
   pages: 50–59
   themes:
-  - Information Structure
+  - Definiteness & Uniqueness
   - Formal Semantics
+  - Presupposition & Projection
   link: https://utexas.box.com/s/53eazbxrvozrpkh9o1sdlzbd1yhekr2v
 - type: conference-paper
   title: A Superlative Argument for a Minimal Theory of Definiteness
@@ -600,8 +724,9 @@
   publisher: eLanguage.net
   pages: 177–196
   themes:
+  - Definiteness & Uniqueness
   - Formal Semantics
-  - Definiteness
+  - Degree & Intensification
   link: http://eecoppock.info/salt2014-final.pdf
 - type: book-chapter
   title: Mere-ology
@@ -615,7 +740,8 @@
   pages: 150–173
   themes:
   - Formal Semantics
-  - Philosophy of Language
+  - Focus & Topic
+  - Presupposition & Projection
   link: http://eecoppock.info/Mere-ology1.pdf
 - type: book-chapter
   title: Semantics and Pragmatics
@@ -632,7 +758,7 @@
   publisher: Librarie Droz
   themes:
   - Formal Semantics
-  - Philosophy of Language
+  - Pragmatics
 - type: conference-paper
   title: Sole Sisters
   authors:
@@ -644,7 +770,8 @@
   pages: 197–217
   themes:
   - Formal Semantics
-  - Definiteness
+  - Definiteness & Uniqueness
+  - Focus & Topic
   link: http://elanguage.net/journals/salt/article/view/21.197
 - type: conference-paper
   title: It-clefts are IT (inquiry terminating) constructions
@@ -653,6 +780,7 @@
   - David Beaver
   - Emilie Destruel
   - Dylan Bumford
+  - Edgar Onea
   - Elizabeth Coppock
   year: 2012
   book: Proceedings of Semantics and Linguistic Theory (SALT) 22
@@ -661,7 +789,9 @@
   themes:
   - Information Structure
   - Clefts
-  link: http://elanguage.net/journals/salt/article/view/22.441/3480
+  - Questions Under Discussion
+  link: https://doi.org/10.3765/salt.v22i0.2640
+  doi: 10.3765/salt.v22i0.2640
 - type: conference-paper
   title: Exclusive Updates!
   authors:
@@ -680,7 +810,7 @@
   pages: 291–300
   themes:
   - Formal Semantics
-  - Focus
+  - Focus & Topic
   link: http://eecoppock.info/CoppockBeaver-ExclusiveUpdates.pdf
 - type: conference-paper
   title: Exclusivity, Uniqueness and Definiteness
@@ -694,7 +824,8 @@
   pages: 59–76
   themes:
   - Formal Semantics
-  - Definiteness
+  - Definiteness & Uniqueness
+  - Focus & Topic
   link: http://eecoppock.info/eiss9_coppock-and-beaver.pdf
 - type: conference-paper
   title: 'Weak Uniqueness: The only difference between definites and indefinites'
@@ -708,7 +839,7 @@
   pages: 527–544
   themes:
   - Formal Semantics
-  - Definiteness
+  - Definiteness & Uniqueness
   link: http://elanguage.net/journals/salt/article/view/22.527/3569
 - type: conference-paper
   title: Hungarian Focus is not Exhausted
@@ -725,7 +856,7 @@
   pages: 342–359
   themes:
   - Information Structure
-  - Focus
+  - Focus & Topic
 - type: conference-paper
   title: What projects and why
   authors:
@@ -741,7 +872,7 @@
   publisher: CLC Publications, Cornell
   pages: 309–327
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Pragmatics
 - type: conference-paper
   title: Investigating properties of projective meaning
@@ -754,7 +885,7 @@
   book: Workshop on Projective Meanings
   location: Ohio State University
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Pragmatics
 - type: conference-paper
   title: 'Addendum: Investigating properties of projective meaning'
@@ -767,7 +898,7 @@
   book: Addendum to Workshop on Projective Meanings
   location: Ohio State University
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Pragmatics
 - type: book-chapter
   title: Have you Noticed that your Belly Button Lint Colour is Related to the Colour of your Clothing?
@@ -782,25 +913,30 @@
   publisher: Elsevier
   pages: 65–99
   themes:
-  - Presupposition
+  - Presupposition & Projection
 - type: book-chapter
   title: The Puzzle of Ambiguity
   authors:
   - Thomas Wasow
+  - A. Perfors
   - David Beaver
-  - Amy Perfors
   year: 2005
-  book: Essays in Honor of Steve Lapointe
-  editor: Peter Sells
+  book: 'Morphology and the Web of Grammar: Essays in Memory of Steven G. Lapointe'
   publisher: CSLI Publications
   themes:
   - Formal Semantics
-  - Ambiguity
+  - Ambiguity & Vagueness
+  - Pragmatics
+  editors:
+  - C. O. Orgun
+  - Peter Sells
+  pages: 265–282
+  link: https://hdl.handle.net/2440/56354
 - type: conference-paper
   title: 'Bad Subject: (Non-)Canonicality and NP Distribution in Existentials'
   authors:
-  - Itamar Francez
   - David Beaver
+  - Itamar Francez
   - Dmitry Levinson
   year: 2005
   book: Proceedings of Semantics and Linguistic Theory XV
@@ -809,42 +945,53 @@
   - Jonathan Howell
   publisher: CLC Publications, Cornell
   themes:
-  - Syntax
+  - Syntax–Semantics Interface
   - Information Structure
+  - Definiteness & Uniqueness
+  pages: 19–43
+  doi: 10.3765/salt.v15i0.2920
+  link: https://doi.org/10.3765/salt.v15i0.2920
 - type: conference-paper
   title: The (non)Utility of Linguistic Features for Predicting Prominence in Spontaneous Speech
   authors:
-  - Jason Brenier
+  - Jason M. Brenier
   - Ani Nenkova
   - Anubha Kothari
-  - Lauren Whitton
-  - Dan Jurafsky
+  - Laura Whitton
   - David Beaver
+  - Dan Jurafsky
   year: 2006
   book: Proceedings of IEEE/ACL 2006 Workshop on Spoken Language Technology
   themes:
   - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
   - Prosody
+  link: https://nlp.stanford.edu/pubs/1086_brenier.pdf
 - type: conference-paper
   title: 'To Memorize or to Predict: Prominence labeling in Conversational Speech'
   authors:
   - Ani Nenkova
   - Jason Brenier
   - Anubha Kothari
-  - Dan Jurafsky
-  - Stefan Calhoun
-  - Lauren Whitton
+  - Sasha Calhoun
+  - Laura Whitton
   - David Beaver
+  - Dan Jurafsky
   year: 2007
-  book: Proceedings of NAACL-HLT 2007
+  book: 'Human Language Technologies 2007: The Conference of the North American Chapter of the Association for Computational
+    Linguistics; Proceedings of the Main Conference'
   themes:
   - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
   - Prosody
-- type: conference-paper
+  pages: 9–16
+  publisher: Association for Computational Linguistics
+  link: https://aclanthology.org/N07-1002/
+- type: article
   title: 'When Semantics Meets Phonetics: Acoustical Studies of Second Occurrence Focus'
   authors:
-  - Brady Clark
-  - David Beaver
+  - David I. Beaver
+  - Brady Zack Clark
   - Edward Flemming
   - T. Florian Jaeger
   - Maria Wolters
@@ -854,8 +1001,11 @@
   issue: '2'
   themes:
   - Information Structure
-  - Focus
+  - Focus & Topic
   - Prosody
+  - Experimental Methods
+  pages: 245–276
+  link: https://www.jstor.org/stable/40070842
 - type: book-chapter
   title: The Dynamics of Topic and Focus
   authors:
@@ -873,6 +1023,7 @@
   pages: 123–145
   themes:
   - Information Structure
+  - Focus & Topic
   - Formal Semantics
 - type: conference-paper
   title: On the logic of verbal modification
@@ -885,6 +1036,8 @@
   pages: 3–9
   themes:
   - Formal Semantics
+  - Logic & Formal Models
+  - Time, Events & Modification
 - type: book-chapter
   title: Input-Output Mismatches in OT
   authors:
@@ -900,6 +1053,7 @@
   themes:
   - Formal Semantics
   - Pragmatics
+  - Optimality & Optimization
 - type: book-chapter
   title: Accommodating Topics
   authors:
@@ -913,7 +1067,7 @@
   pages: 79–90
   themes:
   - Information Structure
-  - Presupposition
+  - Presupposition & Projection
 - type: conference-paper
   title: Form-Meaning Asymmetries and Bidirectional Optimization
   authors:
@@ -929,6 +1083,7 @@
   pages: 138–148
   themes:
   - Formal Semantics
+  - Optimality & Optimization
 - type: conference-paper
   title: A Uniform Analysis of Before and After
   authors:
@@ -943,7 +1098,7 @@
   pages: 37–54
   themes:
   - Formal Semantics
-  - Temporal Semantics
+  - Time, Events & Modification
 - type: conference-paper
   title: Monotonicity and Focus Sensitivity
   authors:
@@ -954,8 +1109,11 @@
   editor: Brendan Jackson
   publisher: CLC Publications, Cornell
   themes:
-  - Focus
+  - Focus & Topic
   - Formal Semantics
+  pages: 40–58
+  doi: 10.3765/salt.v12i0.2868
+  link: https://doi.org/10.3765/salt.v12i0.2868
 - type: conference-paper
   title: The Proper Treatments of Focus Sensitivity
   authors:
@@ -969,7 +1127,7 @@
   publisher: Cascadilla Press
   pages: 15–28
   themes:
-  - Focus
+  - Focus & Topic
   - Formal Semantics
 - type: book-chapter
   title: Presupposition in DRT
@@ -985,14 +1143,15 @@
   publisher: CSLI Publications
   pages: 23–43
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
+  - Logic & Formal Models
 - type: book-chapter
   title: Pragmatics, and That's an Order
   authors:
   - David Beaver
   year: 2002
-  book: Logic, Language and Visual Information
+  book: Words, Proofs and Diagrams
   editors:
   - David Barker-Plummer
   - David Beaver
@@ -1002,7 +1161,10 @@
   pages: 191–215
   themes:
   - Pragmatics
-  - Philosophy of Language
+  - Presupposition & Projection
+  - Anaphora & Reference
+  - Formal Semantics
+  link: https://press.uchicago.edu/ucp/books/book/distributed/W/bo3632773.html
 - type: conference-paper
   title: Local Satisfaction Preferred
   authors:
@@ -1015,8 +1177,9 @@
   publisher: ILLC, Amsterdam
   pages: 57–72
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
+  - Optimality & Optimization
 - type: conference-paper
   title: The Logic of Anaphora Resolution
   authors:
@@ -1027,8 +1190,9 @@
   publisher: ILLC, Amsterdam
   pages: 55–60
   themes:
-  - Anaphora
+  - Anaphora & Reference
   - Formal Semantics
+  - Logic & Formal Models
 - type: conference-paper
   title: Topic and Focus Sensitivity
   authors:
@@ -1042,7 +1206,7 @@
   pages: 61–66
   themes:
   - Information Structure
-  - Focus
+  - Focus & Topic
 - type: book-chapter
   title: 'Presupposition Accommodation: A Plea for Common Sense'
   authors:
@@ -1056,7 +1220,8 @@
   publisher: CSLI Publications
   pages: 21–44
   themes:
-  - Presupposition
+  - Presupposition & Projection
+  - Pragmatics
 - type: conference-paper
   title: When Variables Don't Vary Enough
   authors:
@@ -1070,6 +1235,8 @@
   pages: 35–60
   themes:
   - Formal Semantics
+  - Logic & Formal Models
+  - Anaphora & Reference
 - type: conference-paper
   title: The Kinematics of Presupposition
   authors:
@@ -1082,8 +1249,9 @@
   publisher: ILLC, Amsterdam
   pages: 17–36
   themes:
-  - Presupposition
+  - Presupposition & Projection
   - Formal Semantics
+  - Logic & Formal Models
 - type: book-chapter
   title: Words, Proofs and Diagrams (Introduction)
   authors:
@@ -1095,8 +1263,8 @@
   book: Words, Proofs and Diagrams
   publisher: CSLI Publications
   themes:
-  - Philosophy of Language
-  - Logic
+  - Logic & Formal Models
+  - Formal Semantics
 - type: book-chapter
   title: Pragmatics (to a First Approximation)
   authors:
@@ -1119,6 +1287,10 @@
   year: 2021
   source: Newsweek Magazine
   date: February 9, 2021
+  themes:
+  - Social & Political Language
+  - Ideology & Political Discourse
+  - Speech Acts & Assertion
 - type: media
   title: Interview on Charles Adler Tonight (CBC)
   authors:
@@ -1135,6 +1307,10 @@
   year: 2019
   source: New York Times (Opinion)
   date: May 16, 2019
+  themes:
+  - Social & Political Language
+  - Ideology & Political Discourse
+  - Intergroup Bias & Slurs
 - type: media
   title: Unlike all previous U.S. presidents, Trump almost never mentions democratic ideals
   authors:
@@ -1143,6 +1319,9 @@
   year: 2017
   source: The Monkey Cage, Washington Post
   date: February 7, 2017
+  themes:
+  - Social & Political Language
+  - Ideology & Political Discourse
 - type: media
   title: Interview on national Japanese public television (NHK)
   authors:
@@ -1158,6 +1337,9 @@
   year: 2017
   source: Columbia Journalism Review
   date: September 27, 2017
+  themes:
+  - Social & Political Language
+  - Ideology & Political Discourse
 - type: media
   title: How Trump's speaking style drives home his message
   authors:
@@ -1165,6 +1347,9 @@
   year: 2017
   source: Philadelphia Inquirer
   date: January 26, 2017
+  themes:
+  - Social & Political Language
+  - Ideology & Political Discourse
 - type: media
   title: Analyzing Application Essays
   authors:
@@ -1172,6 +1357,9 @@
   year: 2015
   source: Inside Higher Ed
   date: January 8, 2015
+  themes:
+  - Computational & Corpus Linguistics
+  - Language & Cognition
 - type: media
   title: 'Twitterology: A New Science?'
   authors:
@@ -1179,6 +1367,9 @@
   year: 2011
   source: New York Times
   date: October 29, 2011
+  themes:
+  - Computational & Corpus Linguistics
+  - Corpus & Dialogue Analysis
 - type: media
   title: It's All Semantics
   authors:
@@ -1193,3 +1384,97 @@
   year: 2007
   source: Freakonomics Blog, New York Times
   date: August 24, 2007
+- type: conference-paper
+  title: 'Clefts: Quite the contrary!'
+  authors:
+  - Emilie Destruel
+  - David Beaver
+  - Elizabeth Coppock
+  year: 2017
+  book: Proceedings of Sinn und Bedeutung 21
+  pages: 335–346
+  link: https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/view/141
+  notes: Original proceedings year according to coauthor publication list; current online archive labels issue 2018 and provides
+    2019 citation.
+  themes:
+  - Information Structure
+  - Clefts
+  - Pragmatics
+- type: book-chapter
+  title: A Cross-Linguistic Study of the Non-at-issueness of Exhaustive Inferences
+  authors:
+  - Emilie Destruel
+  - Leah Velleman
+  - Edgar Onea
+  - Dylan Bumford
+  - Jingyang Xue
+  - David Beaver
+  year: 2015
+  book: Experimental Perspectives on Presuppositions
+  editors:
+  - Florian Schwarz
+  publisher: Springer
+  pages: 135–156
+  doi: 10.1007/978-3-319-07980-6_6
+  link: https://doi.org/10.1007/978-3-319-07980-6_6
+  themes:
+  - Presupposition & Projection
+  - Information Structure
+  - Focus & Topic
+  - Experimental Methods
+- type: conference-paper
+  title: Vagueness Is Rational under Uncertainty
+  authors:
+  - Joey Frazee
+  - David Beaver
+  year: 2010
+  book: 'Logic, Language and Meaning: 17th Amsterdam Colloquium, Revised Selected Papers'
+  editors:
+  - Maria Aloni
+  - Harald Bastiaanse
+  - Tikitu de Jager
+  - Katrin Schulz
+  publisher: Springer
+  pages: 153–162
+  doi: 10.1007/978-3-642-14287-1_16
+  link: https://doi.org/10.1007/978-3-642-14287-1_16
+  notes: Earlier conference proceedings version, 2009, DOI 10.53437/3x6fcd80.
+  themes:
+  - Formal Semantics
+  - Ambiguity & Vagueness
+  - Pragmatics
+  - Degree & Intensification
+  - Optimality & Optimization
+- type: conference-paper
+  title: What does he mean?
+  authors:
+  - Maria Wolters
+  - David Beaver
+  year: 2001
+  book: Proceedings of the Twenty-Third Annual Meeting of the Cognitive Science Society
+  editors:
+  - Johanna D. Moore
+  - Keith Stenning
+  publisher: Lawrence Erlbaum Associates
+  pages: 1176–1180
+  link: https://conferences.inf.ed.ac.uk/cogsci2001/pdf-files/1148.pdf
+  themes:
+  - Anaphora & Reference
+  - Prosody
+  - Language & Cognition
+- type: book-chapter
+  title: 'Resonance and Continuation: how framing shapes future conversation'
+  authors:
+  - Nicholas Asher
+  - David Beaver
+  year: null
+  status: in press
+  book: Misinformation and Other Epistemic Pathologies
+  editors:
+  - Mihaela Popa-Wyatt
+  publisher: Cambridge University Press
+  themes:
+  - Social & Political Language
+  - Ideology & Political Discourse
+  - Pragmatics
+  - Philosophy of Language
