@@ -1,36 +1,88 @@
-- title: "Is there a superlative rabbit in the ordinal hat? A study of ordinals vs. degree modifiers in nested definites"
+- type: article
+  title: 'Strategic Dialogue Assessment: The Crooked Path to Innocence'
   authors:
-    - Elizabeth Coppock
-    - David Beaver
-    - Wilder Perkins
-    - Emily Richardson
+  - Anshun Asher Zheng
+  - Junyi Jessy Li
+  - David I. Beaver
+  year: 2026
+  journal: Dialogue & Discourse
+  volume: '17'
+  pages: 1–53
+  doi: 10.5210/dad.2026.101
+  link: https://aclanthology.org/2026.dnd-17.1/
+  themes:
+  - Computational & Corpus Linguistics
+  - Pragmatics
+- type: preprint
+  title: 'HERO''S JOURNEY: Testing Complex Rule Induction with Text Games'
+  authors:
+  - Anshun Asher Zheng
+  - Kanishka Misra
+  - David I. Beaver
+  - Junyi Jessy Li
+  year: 2026
+  source: arXiv:2606.02556
+  link: https://arxiv.org/abs/2606.02556
+  themes:
+  - Computational & Corpus Linguistics
+- type: preprint
+  title: 'Assertion and Belief: Moore''s Paradox in Language Models'
+  authors:
+  - Anshun Asher Zheng
+  - Weili Cao
+  - Fangcong Yin
+  - David Beaver
+  - Junyi Jessy Li
+  year: 2026
+  source: arXiv:2610.25586
+  link: https://arxiv.org/abs/2610.25586
+  themes:
+  - Computational & Corpus Linguistics
+  - Pragmatics
+  - Philosophy of Language
+
+- title: Is there a superlative rabbit in the ordinal hat? A study of ordinals vs. degree modifiers in nested definites
+  authors:
+  - Elizabeth Coppock
+  - David Beaver
+  - Wilder Perkins
+  - Emily Richardson
   year: 2025
-  book: "Proceedings of Experiments in Linguistic Meaning 3 (ELM 3)"
+  book: Proceedings of Experiments in Linguistic Meaning 3 (ELM 3)
   editors:
-    - Tyler Knowlton
-    - Florian Schwarz
-    - Anna Papafragou
-  publisher: "University of Pennsylvania"
-  location: "Philadelphia, PA"
-  pages: "117–129"
+  - Tyler Knowlton
+  - Florian Schwarz
+  - Anna Papafragou
+  publisher: University of Pennsylvania
+  location: Philadelphia, PA
+  pages: 117–129
   type: conference-paper
-  themes: ["Formal Semantics", "Information Structure"]
-  link: https://doi.org/10.3765/elm.3.3000  # update if final DOI differs
-- title: "Do *they* mean ‘us’? Interpreting Referring Expression variation under Intergroup Bias"
+  themes:
+  - Formal Semantics
+  - Information Structure
+  link: https://doi.org/10.3765/elm.3.5859
+  doi: 10.3765/elm.3.5859
+
+- title: Do *they* mean ‘us’? Interpreting Referring Expression variation under Intergroup Bias
   authors:
-    - Venkata S. Govindarajan
-    - Matianyu Zang
-    - Kyle Mahowald
-    - David Beaver
-    - Junyi Jessy Li
+  - Venkata S. Govindarajan
+  - Matianyu Zang
+  - Kyle Mahowald
+  - David Beaver
+  - Junyi Jessy Li
   year: 2024
-  book: "Findings of the Association for Computational Linguistics: EMNLP 2024"
-  publisher: "Association for Computational Linguistics"
-  pages: "9772–9785"
-  location: "Miami, Florida, USA"
+  book: 'Findings of the Association for Computational Linguistics: EMNLP 2024'
+  publisher: Association for Computational Linguistics
+  pages: 9772–9785
+  location: Miami, Florida, USA
   type: conference-paper
-  themes: ["Social & Political Language", "Computational & Corpus Linguistics", "Pragmatics"]
-  link: https://aclanthology.org/2024.findings-emnlp.850  # replace with confirmed if different
+  themes:
+  - Social & Political Language
+  - Computational & Corpus Linguistics
+  - Pragmatics
+  link: https://aclanthology.org/2024.findings-emnlp.571/
+  doi: 10.18653/v1/2024.findings-emnlp.571
+
 - type: book
   title: The Politics of Language
   authors:
@@ -533,27 +585,41 @@
 - type: conference-paper
   title: Counterfactual Probing for the Influence of Affect and Specificity on Intergroup Bias
   authors:
-  - Venkata S. Govindarajan
+  - Venkata Subrahmanyan Govindarajan
   - David Beaver
-  - Jason J. Li
+  - Kyle Mahowald
+  - Junyi Jessy Li
   year: 2023
   book: 'Findings of the Association for Computational Linguistics: ACL 2023'
   pages: 12853–12862
   themes:
   - Computational & Corpus Linguistics
   - Social & Political Language
+  publisher: Association for Computational Linguistics
+  location: Toronto, Canada
+  doi: 10.18653/v1/2023.findings-acl.813
+  link: https://aclanthology.org/2023.findings-acl.813/
+
 - type: conference-paper
   title: 'How people talk about each other: Modeling Generalized Intergroup Bias and Emotion'
   authors:
-  - Venkata S. Govindarajan
-  - Jason J. Li
-  - David Beaver
+  - Venkata Subrahmanyan Govindarajan
+  - Katherine Atwell
+  - Barea Sinno
+  - Malihe Alikhani
+  - David I. Beaver
+  - Junyi Jessy Li
   year: 2023
-  book: Proceedings of the 17th Conference of the European Chapter of the ACL
+  book: Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics
   pages: 2496–2506
   themes:
   - Computational & Corpus Linguistics
   - Social & Political Language
+  publisher: Association for Computational Linguistics
+  location: Dubrovnik, Croatia
+  doi: 10.18653/v1/2023.eacl-main.183
+  link: https://aclanthology.org/2023.eacl-main.183/
+
 - type: conference-paper
   title: 'Raising hell: On the hyper-projectivity of slurs'
   authors:
