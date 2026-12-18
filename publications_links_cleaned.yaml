@@ -131,8 +131,8 @@
 - type: edited-volume
   title: Words, Proofs and Diagrams
   authors:
-  - David Barker-Plummer
-  - David Beaver
+  - Dave Barker-Plummer
+  - David I. Beaver
   - Johan van Benthem
   - Patrick Scotto di Luzio
   year: 2002
@@ -140,6 +140,8 @@
   themes:
   - Philosophy of Language
   - Logic
+  link: https://press.uchicago.edu/ucp/books/book/distributed/W/bo3632773.html
+
 - type: article
   title: '“We’re running out of fuel”: When does miscommunication go unrepaired?'
   authors:
@@ -253,6 +255,8 @@
   - Presupposition
   - Formal Semantics
   link: https://doi.org/10.1146/annurev-linguistics-011516-033952
+  doi: 10.1146/annurev-linguistics-011516-033952
+
 - type: article
   title: 'The Best Question: Explaining the Projection Behavior of Factives'
   authors:
@@ -439,8 +443,8 @@
 - type: article
   title: 'Always and Only: Why not all Focus Sensitive Operators are Alike'
   authors:
-  - Brady Clark
   - David Beaver
+  - Brady Clark
   year: 2003
   journal: Natural Language Semantics
   volume: '11'
@@ -449,6 +453,9 @@
   themes:
   - Focus
   - Formal Semantics
+  doi: 10.1023/A:1025542629721
+  link: https://doi.org/10.1023/A:1025542629721
+
 - type: article
   title: A Partial Account of Presupposition Projection
   authors:
@@ -462,6 +469,9 @@
   themes:
   - Presupposition
   - Formal Semantics
+  doi: 10.1023/A:1008371413822
+  link: https://doi.org/10.1023/A:1008371413822
+
 - type: article
   title: An Infinite Number of Monkeys
   authors:
@@ -475,49 +485,64 @@
   - Presupposition
   - Formal Semantics
 - type: handbook-chapter
-  title: Linguistic Accommodation (Annotated Bibliography)
+  title: Linguistic Accommodation
   authors:
-  - Kristin Denlinger
   - David Beaver
+  - Kristie Denlinger
   year: 2022
   book: Oxford Bibliographies
   publisher: Oxford University Press
   themes:
   - Pragmatics
   - Philosophy of Language
+  doi: 10.1093/obo/9780199772810-0283
+  link: https://doi.org/10.1093/obo/9780199772810-0283
+
 - type: handbook-chapter
-  title: Presupposition and Negation
+  title: Negation and Presupposition
   authors:
-  - Kristin Denlinger
   - David Beaver
-  year: 2021
+  - K. Denlinger
+  year: 2020
   book: The Oxford Handbook of Negation
   publisher: Oxford University Press
   themes:
   - Presupposition
   - Formal Semantics
+  pages: 369–388
+  doi: 10.1093/oxfordhb/9780198830528.013.22
+  link: https://doi.org/10.1093/oxfordhb/9780198830528.013.22
+
 - type: handbook-chapter
   title: Presupposition
   authors:
-  - David Beaver
+  - David I. Beaver
   - Bart Geurts
+  - Kristie Denlinger
   year: 2021
   book: Stanford Encyclopedia of Philosophy
   themes:
   - Presupposition
   - Philosophy of Language
   - Formal Semantics
+  link: https://plato.stanford.edu/entries/presupposition/
+  notes: Substantive revision of the 2011 entry, updated in 2014.
+
 - type: handbook-chapter
   title: Question-based models of information structure
   authors:
-  - Laura Velleman
+  - Leah Velleman
   - David Beaver
   year: 2016
-  book: The Handbook of Information Structure
+  book: The Oxford Handbook of Information Structure
   publisher: Oxford University Press
   themes:
   - Information Structure
   - Formal Semantics
+  pages: 86–107
+  doi: 10.1093/oxfordhb/9780199642670.013.29
+  link: https://doi.org/10.1093/oxfordhb/9780199642670.013.29
+
 - type: handbook-chapter
   title: Semantics
   authors:
@@ -719,6 +744,7 @@
   - David Beaver
   - Emilie Destruel
   - Dylan Bumford
+  - Edgar Onea
   - Elizabeth Coppock
   year: 2012
   book: Proceedings of Semantics and Linguistic Theory (SALT) 22
@@ -727,7 +753,9 @@
   themes:
   - Information Structure
   - Clefts
-  link: http://elanguage.net/journals/salt/article/view/22.441/3480
+  link: https://doi.org/10.3765/salt.v22i0.2640
+  doi: 10.3765/salt.v22i0.2640
+
 - type: conference-paper
   title: Exclusive Updates!
   authors:
@@ -853,20 +881,25 @@
   title: The Puzzle of Ambiguity
   authors:
   - Thomas Wasow
+  - A. Perfors
   - David Beaver
-  - Amy Perfors
   year: 2005
-  book: Essays in Honor of Steve Lapointe
-  editor: Peter Sells
+  book: 'Morphology and the Web of Grammar: Essays in Memory of Steven G. Lapointe'
   publisher: CSLI Publications
   themes:
   - Formal Semantics
   - Ambiguity
+  editors:
+  - C. O. Orgun
+  - Peter Sells
+  pages: 265–282
+  link: https://hdl.handle.net/2440/56354
+
 - type: conference-paper
   title: 'Bad Subject: (Non-)Canonicality and NP Distribution in Existentials'
   authors:
-  - Itamar Francez
   - David Beaver
+  - Itamar Francez
   - Dmitry Levinson
   year: 2005
   book: Proceedings of Semantics and Linguistic Theory XV
@@ -877,40 +910,50 @@
   themes:
   - Syntax
   - Information Structure
+  pages: 19–43
+  doi: 10.3765/salt.v15i0.2920
+  link: https://doi.org/10.3765/salt.v15i0.2920
+
 - type: conference-paper
   title: The (non)Utility of Linguistic Features for Predicting Prominence in Spontaneous Speech
   authors:
-  - Jason Brenier
+  - Jason M. Brenier
   - Ani Nenkova
   - Anubha Kothari
-  - Lauren Whitton
-  - Dan Jurafsky
+  - Laura Whitton
   - David Beaver
+  - Dan Jurafsky
   year: 2006
   book: Proceedings of IEEE/ACL 2006 Workshop on Spoken Language Technology
   themes:
   - Computational & Corpus Linguistics
   - Prosody
+  link: https://nlp.stanford.edu/pubs/1086_brenier.pdf
+
 - type: conference-paper
   title: 'To Memorize or to Predict: Prominence labeling in Conversational Speech'
   authors:
   - Ani Nenkova
   - Jason Brenier
   - Anubha Kothari
-  - Dan Jurafsky
-  - Stefan Calhoun
-  - Lauren Whitton
+  - Sasha Calhoun
+  - Laura Whitton
   - David Beaver
+  - Dan Jurafsky
   year: 2007
-  book: Proceedings of NAACL-HLT 2007
+  book: 'Human Language Technologies 2007: The Conference of the North American Chapter of the Association for Computational Linguistics; Proceedings of the Main Conference'
   themes:
   - Computational & Corpus Linguistics
   - Prosody
-- type: conference-paper
+  pages: 9–16
+  publisher: Association for Computational Linguistics
+  link: https://aclanthology.org/N07-1002/
+
+- type: article
   title: 'When Semantics Meets Phonetics: Acoustical Studies of Second Occurrence Focus'
   authors:
-  - Brady Clark
-  - David Beaver
+  - David I. Beaver
+  - Brady Zack Clark
   - Edward Flemming
   - T. Florian Jaeger
   - Maria Wolters
@@ -922,6 +965,9 @@
   - Information Structure
   - Focus
   - Prosody
+  pages: 245–276
+  link: https://www.jstor.org/stable/40070842
+
 - type: book-chapter
   title: The Dynamics of Topic and Focus
   authors:
@@ -1022,6 +1068,10 @@
   themes:
   - Focus
   - Formal Semantics
+  pages: 40–58
+  doi: 10.3765/salt.v12i0.2868
+  link: https://doi.org/10.3765/salt.v12i0.2868
+
 - type: conference-paper
   title: The Proper Treatments of Focus Sensitivity
   authors:
@@ -1058,7 +1108,7 @@
   authors:
   - David Beaver
   year: 2002
-  book: Logic, Language and Visual Information
+  book: Words, Proofs and Diagrams
   editors:
   - David Barker-Plummer
   - David Beaver
@@ -1069,6 +1119,8 @@
   themes:
   - Pragmatics
   - Philosophy of Language
+  link: https://press.uchicago.edu/ucp/books/book/distributed/W/bo3632773.html
+
 - type: conference-paper
   title: Local Satisfaction Preferred
   authors:
@@ -1259,3 +1311,77 @@
   year: 2007
   source: Freakonomics Blog, New York Times
   date: August 24, 2007
+
+- type: conference-paper
+  title: 'Clefts: Quite the contrary!'
+  authors:
+  - Emilie Destruel
+  - David Beaver
+  - Elizabeth Coppock
+  year: 2017
+  book: Proceedings of Sinn und Bedeutung 21
+  pages: 335–346
+  link: https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/view/141
+  notes: Original proceedings year according to coauthor publication list; current online archive labels issue 2018 and provides 2019 citation.
+  themes:
+  - Information Structure
+  - Clefts
+  - Pragmatics
+- type: book-chapter
+  title: A Cross-Linguistic Study of the Non-at-issueness of Exhaustive Inferences
+  authors:
+  - Emilie Destruel
+  - Leah Velleman
+  - Edgar Onea
+  - Dylan Bumford
+  - Jingyang Xue
+  - David Beaver
+  year: 2015
+  book: Experimental Perspectives on Presuppositions
+  editors:
+  - Florian Schwarz
+  publisher: Springer
+  pages: 135–156
+  doi: 10.1007/978-3-319-07980-6_6
+  link: https://doi.org/10.1007/978-3-319-07980-6_6
+  themes:
+  - Presupposition
+  - Information Structure
+  - Pragmatics
+- type: conference-paper
+  title: Vagueness Is Rational under Uncertainty
+  authors:
+  - Joey Frazee
+  - David Beaver
+  year: 2010
+  book: 'Logic, Language and Meaning: 17th Amsterdam Colloquium, Revised Selected Papers'
+  editors:
+  - Maria Aloni
+  - Harald Bastiaanse
+  - Tikitu de Jager
+  - Katrin Schulz
+  publisher: Springer
+  pages: 153–162
+  doi: 10.1007/978-3-642-14287-1_16
+  link: https://doi.org/10.1007/978-3-642-14287-1_16
+  notes: Earlier conference proceedings version, 2009, DOI 10.53437/3x6fcd80.
+  themes:
+  - Formal Semantics
+  - Pragmatics
+- type: conference-paper
+  title: What does he mean?
+  authors:
+  - Maria Wolters
+  - David Beaver
+  year: 2001
+  book: Proceedings of the Twenty-Third Annual Meeting of the Cognitive Science Society
+  editors:
+  - Johanna D. Moore
+  - Keith Stenning
+  publisher: Lawrence Erlbaum Associates
+  pages: 1176–1180
+  link: https://conferences.inf.ed.ac.uk/cogsci2001/pdf-files/1148.pdf
+  themes:
+  - Prosody
+  - Anaphora
+  - Language & Cognition
