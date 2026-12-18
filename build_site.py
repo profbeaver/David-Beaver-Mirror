@@ -209,7 +209,7 @@ cv_body="""<main class="shell"><div class="cv-layout">
 </div></main></body></html>"""
 output.with_name('cv.html').write_text(cv_header+cv_body)
 # Canonical public URL is configurable when the site moves to a custom domain.
-base=os.environ.get('PUBLIC_SITE_URL','https://profbeaver.github.io/David-Beaver-Publications/').rstrip('/')+'/'
+base=os.environ.get('PUBLIC_SITE_URL','https://davidbeaver.net/').rstrip('/')+'/'
 person={"@context":"https://schema.org","@type":"Person","@id":base+"#david-beaver","name":"David I. Beaver","alternateName":"David Beaver","url":base,"jobTitle":"Professor of Cognitive Science, Linguistics, and Philosophy; Director of CLaMS","affiliation":{"@type":"CollegeOrUniversity","name":"University of Graz"},"sameAs":["https://scholar.google.com/citations?user=hwZU5D4AAAAJ&hl=en","https://experts.utexas.edu/david_beaver"]}
 pages=['index.html','publications.html','about.html','news.html','cv.html']
 for name in pages:
