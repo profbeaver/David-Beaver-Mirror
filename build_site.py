@@ -5,7 +5,7 @@ Also writes about.html, news.html and cv.html in the same directory.
 Run build_cv.py after this script to regenerate the downloadable CV.
 Requires PyYAML (build time only). No JavaScript or network dependency for reading the list.
 """
-import html, sys
+import html, sys, json, os
 from pathlib import Path
 from urllib.parse import urlparse
 import yaml
@@ -54,14 +54,26 @@ def bookcard(p,feature=False):
     src=covers.get(p['title'])
     cover=f'<img class="cover" src="{ESC(src)}" alt="Cover of {title(p)}">' if src else '' 
     return f'<article class="book-card {"featured" if feature else ""}">{cover}<div><p class="meta">{ESC(status(p))} · {ESC(p.get("publisher",""))}</p><h3>{title(p)}</h3><p class="byline">{"Edited by " if kind(p)=="edited-volume" else ""}{authors(p)}</p>{link(p,"Publisher page")}</div></article>'
+theme_groups={
+    "Semantics & Pragmatics": ["Formal Semantics","Pragmatics","Presupposition & Projection","Anaphora & Reference","Definiteness & Uniqueness","Information Structure","Focus & Topic","Questions Under Discussion","Clefts","Prosody","Speech Acts & Assertion","Degree & Intensification","Ambiguity & Vagueness","Time, Events & Modification","Syntax–Semantics Interface"],
+    "Language, Society & Politics": ["Social & Political Language","Ideology & Political Discourse","Intergroup Bias & Slurs"],
+    "Computation & Cognition": ["Computational & Corpus Linguistics","Language Models","Corpus & Dialogue Analysis","Language & Cognition"],
+    "Philosophy & Formal Foundations": ["Philosophy of Language","Logic & Formal Models","Optimality & Optimization"],
+    "Research Methods": ["Experimental Methods","Research Methods & Resources"],
+}
+def filter_themes(tags):
+    return tags+["group:"+g for g,ts in theme_groups.items() if set(tags).intersection(ts)]
 def pubcard(p,i):
     themes=p.get('themes') or []
     tags=''.join(f'<span>{ESC(t)}</span>' for t in themes)
-    return f'<article class="publication" id="publication-{i}" data-type="{ESC(kind(p))}" data-year="{ESC(year(p))}" data-status="{ESC(p.get("status",""))}" data-themes="{ESC("|".join(themes))}"><div class="date">{ESC(status(p))}</div><div><h3>{title(p)}</h3><p class="byline">{"Edited by " if kind(p)=="edited-volume" else ""}{authors(p)}</p><p class="citation">{venue(p)}</p><div class="details"><span class="type">{ESC(labels.get(kind(p),kind(p)))}</span>{link(p)}</div><div class="themes">{tags}</div></div></article>'
+    return f'<article class="publication" id="publication-{i}" data-type="{ESC(kind(p))}" data-year="{ESC(year(p))}" data-status="{ESC(p.get("status",""))}" data-themes="{ESC("|".join(filter_themes(themes)))}"><div class="date">{ESC(status(p))}</div><div><h3>{title(p)}</h3><p class="byline">{"Edited by " if kind(p)=="edited-volume" else ""}{authors(p)}</p><p class="citation">{venue(p)}</p><div class="details"><span class="type">{ESC(labels.get(kind(p),kind(p)))}</span>{link(p)}</div><div class="themes">{tags}</div></div></article>'
 def options(vals):
     return ''.join(f'<option value="{ESC(v)}">{ESC(label)}</option>' for v,label in vals)
 types=sorted(set(kind(p) for p in data),key=lambda x:labels.get(x,x))
-themes=sorted({t for p in data for t in p.get('themes') or []})
+themes={t for p in data for t in p.get('themes') or []}
+assert themes <= {t for ts in theme_groups.values() for t in ts}, themes
+def grouped_options():
+    return ''.join(f'<optgroup label="{ESC(g)}">'+options([('group:'+g,'All '+g)]+[(t,t) for t in ts if t in themes])+'</optgroup>' for g,ts in theme_groups.items())
 years=sorted({year(p) for p in data if year(p)},reverse=True)
 booklist=[p for p in ordered if kind(p)=='book']
 edited=[p for p in ordered if kind(p)=='edited-volume']
@@ -87,7 +99,7 @@ EDITED_CARDS
 <div class="book-bottom"><a class="tab" href="#all-publications">Explore all publications</a></div></section>
 <section id="all-publications"><div class="section-heading"><h2>All publications</h2></div>
 <p class="no-js-note">The complete bibliography is listed below.</p>
-<div class="pub-filters" role="search" aria-label="Filter publications"><label class="field">Search<input id="search" type="search" placeholder="Title, author or venue"></label><label class="field">Type<select id="type"><option value="">All types</option>TYPE_OPTIONS</select></label><label class="field">Research theme<select id="theme"><option value="">All themes</option>THEME_OPTIONS</select></label><label class="field">Year<select id="year"><option value="">All years</option><option value="in-press">In press</option>YEAR_OPTIONS</select></label></div>
+<div class="pub-filters" role="search" aria-label="Filter publications"><label class="field">Search<input id="search" type="search" placeholder="Title, author or venue"></label><label class="field">Type<select id="type"><option value="">All types</option>TYPE_OPTIONS</select></label><label class="field">Research area or topic<select id="theme"><option value="">All themes</option>THEME_OPTIONS</select></label><label class="field">Year<select id="year"><option value="">All years</option><option value="in-press">In press</option>YEAR_OPTIONS</select></label></div>
 <div class="filter-status"><div id="count" aria-live="polite">PUBLICATION_COUNT publications</div><button class="reset" type="button" id="reset">Clear filters</button></div>
 <div id="pubs">PUBLICATIONS</div><p class="empty" id="empty" hidden>No publications match these filters.</p>
 </section></main>
@@ -100,9 +112,23 @@ const clean=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function filter(){let n=0;rows.forEach(r=>{const y=year.value,match=(!type.value||r.dataset.type===type.value)&&(!theme.value||r.dataset.themes.split('|').includes(theme.value))&&(!y||(y==='in-press'?r.dataset.status==='in press':r.dataset.year===y))&&clean(r.textContent).includes(clean(search.value.trim()));r.hidden=!match;if(match)n++;});count.textContent=n+' of '+rows.length+' publications';empty.hidden=n!==0;}
 [search,type,theme,year].forEach(el=>el.addEventListener(el===search?'input':'change',filter));document.getElementById('reset').addEventListener('click',()=>{[search,type,theme,year].forEach(el=>el.value='');filter();});filter();})();
 </script></body></html>"""
-for key,val in {'BOOK_CARDS':book_html,'EDITED_CARDS':edited_html,'TYPE_OPTIONS':options([(x,labels.get(x,x)) for x in types]),'THEME_OPTIONS':options([(x,x) for x in themes]),'YEAR_OPTIONS':options([(x,x) for x in years]),'PUBLICATION_COUNT':str(len(data)),'PUBLICATIONS':''.join(pubcard(p,i) for i,p in enumerate(ordered,1))}.items():page=page.replace(key,val)
+for key,val in {'BOOK_CARDS':book_html,'EDITED_CARDS':edited_html,'TYPE_OPTIONS':options([(x,labels.get(x,x)) for x in types]),'THEME_OPTIONS':grouped_options(),'YEAR_OPTIONS':options([(x,x) for x in years]),'PUBLICATION_COUNT':str(len(data)),'PUBLICATIONS':''.join(pubcard(p,i) for i,p in enumerate(ordered,1))}.items():page=page.replace(key,val)
 output=Path(sys.argv[2] if len(sys.argv)>2 else 'index.html')
-output.write_text(page)
+# The two formerly hash-based tabs now have crawlable, independently indexable URLs.
+# Old bookmarks still resolve to the new bibliography.
+books_start=page.index('<section id="books">')
+pubs_start=page.index('<section id="all-publications">')
+home=page[:pubs_start]+'</main></body></html>'
+old_start="<script>document.documentElement.classList.add('js');if(location.hash==='#all-publications')document.documentElement.classList.add('all-view');</script>"
+home=home.replace(old_start,"<script>if(location.hash==='#all-publications'||location.hash.startsWith('#publication-'))location.replace('publications.html'+location.hash);</script>")
+pubpage=page[:books_start]+page[pubs_start:]
+pubpage=pubpage.replace(old_start,"<script>document.documentElement.classList.add('js','all-view');</script>")
+pubpage=pubpage.replace("const show=location.hash==='#all-publications'||location.hash.startsWith('#publication-');","const show=true;")
+pubpage=pubpage.replace('David Beaver – Publications</title>','David Beaver – All publications</title>').replace('Books and research publications of David Beaver. Browse by topic, publication type and year.','Complete searchable bibliography of David I. Beaver: semantics, pragmatics, language and society, cognitive science and computational linguistics.')
+def nav_links(markup):
+    return markup.replace('href="#books"','href="index.html"').replace('href="#all-publications"','href="publications.html"').replace('href="index.html#all-publications"','href="publications.html"').replace('href="index.html#books"','href="index.html"')
+output.write_text(nav_links(home))
+output.with_name('publications.html').write_text(nav_links(pubpage))
 # Share the publication page's header, navigation and visual system.
 about_header=page.split('<main class="shell">',1)[0].replace('David Beaver – Publications</title>','David Beaver – About me</title>').replace('Books and research publications of David Beaver. Browse by topic, publication type and year.','David Beaver: academic appointments, biography, and research interests.').replace('<script>document.documentElement.classList.add('+"'js'"+');if(location.hash==='+"'#all-publications'"+')document.documentElement.classList.add('+"'all-view'"+');</script>','').replace('href="#books" aria-current="page"','href="index.html#books"').replace('href="#all-publications">All publications','href="index.html#all-publications">All publications').replace('href="about.html">About me','href="about.html" aria-current="page">About me')
 about_body="""<main class="shell"><div class="about-layout"><h2>About me</h2>
@@ -182,4 +208,17 @@ cv_body="""<main class="shell"><div class="cv-layout">
 <section class="cv-section"><h2>Teaching and graduate supervision</h2><p>Teaching in linguistics, philosophy, and cognitive science at undergraduate and graduate levels. Chair or co-chair of 16 completed PhD dissertations through 2026. Graduate advisor and graduate studies committee chair, UT Austin Linguistics (2022–2025); graduate advisor, Human Dimensions of Organizations (2012–2017).</p></section>
 </div></main></body></html>"""
 output.with_name('cv.html').write_text(cv_header+cv_body)
+# Canonical public URL is configurable when the site moves to a custom domain.
+base=os.environ.get('PUBLIC_SITE_URL','https://profbeaver.github.io/David-Beaver-Publications/').rstrip('/')+'/'
+person={"@context":"https://schema.org","@type":"Person","@id":base+"#david-beaver","name":"David I. Beaver","alternateName":"David Beaver","url":base,"jobTitle":"Professor of Cognitive Science, Linguistics, and Philosophy; Director of CLaMS","affiliation":{"@type":"CollegeOrUniversity","name":"University of Graz"},"sameAs":["https://scholar.google.com/citations?user=hwZU5D4AAAAJ&hl=en","https://experts.utexas.edu/david_beaver"]}
+pages=['index.html','publications.html','about.html','news.html','cv.html']
+for name in pages:
+    f=output.with_name(name); markup=nav_links(f.read_text())
+    canonical=base+('' if name=='index.html' else name)
+    seo=f'<link rel="canonical" href="{ESC(canonical)}"><meta property="og:url" content="{ESC(canonical)}">'
+    if name in ['index.html','about.html']:
+        seo+='<script type="application/ld+json">'+json.dumps(person,ensure_ascii=False).replace('<','\u003c')+'</script>'
+    f.write_text(markup.replace('</head>',seo+'</head>',1))
+output.with_name('sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+ESC(base+('' if n=='index.html' else n))+'</loc></url>\n' for n in pages+['David-Beaver-CV.pdf'])+'</urlset>\n')
+output.with_name('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
 print(f'Built: {len(booklist)} authored books, {len(edited)} edited volumes, {len(data)} records, About, News and CV pages.')
