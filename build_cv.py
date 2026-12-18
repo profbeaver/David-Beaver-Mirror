@@ -39,7 +39,7 @@ pubheading=ParagraphStyle('Publication type',parent=heading,fontSize=11.2,leadin
 story=[Paragraph('David I. Beaver',title),Paragraph('Curriculum vitae',heading),Paragraph('Director, Center for Language, Meaning and Society (CLaMS)<br/>Professor of Cognitive Science, Linguistics, and Philosophy, University of Graz<br/>Professor Emeritus, University of Texas at Austin<br/><link href="mailto:david.beaver@uni-graz.at" color="#185b54">david.beaver@uni-graz.at</link> &nbsp;·&nbsp; <link href="https://scholar.google.com/citations?user=hwZU5D4AAAAJ&amp;hl=en" color="#185b54">Google Scholar</link>',body)]
 for section in soup.xpath('//section[contains(@class, "cv-section")]'):
     name=section.find('h2').text_content().strip()
-    if name in ['Short biography for introductions','Selected books']: continue
+    if section.get('id') == 'speaker-bio' or name == 'Selected books': continue
     section_start=len(story)
     story.append(Paragraph(escape(name),heading))
     for el in section.xpath('./p'):
