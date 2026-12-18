@@ -95,6 +95,8 @@
   - Social & Political Language
   - Ideology
   - Philosophy of Language
+  link: https://press.princeton.edu/books/paperback/9780691242750/the-politics-of-language
+
 - type: book
   title: 'Sense and Sensitivity: How Focus Determines Meaning'
   authors:
@@ -106,6 +108,9 @@
   - Information Structure
   - Focus
   - Formal Semantics
+  link: https://doi.org/10.1002/9781444304176
+  doi: 10.1002/9781444304176
+
 - type: book
   title: Presupposition and Assertion in Dynamic Semantics
   authors:
@@ -116,6 +121,8 @@
   - Presupposition
   - Formal Semantics
   - Philosophy of Language
+  link: https://press.uchicago.edu/ucp/books/book/distributed/P/bo3639443.html
+
 - type: edited-volume
   title: The Construction of Meaning
   authors:
@@ -128,6 +135,8 @@
   themes:
   - Formal Semantics
   - Philosophy of Language
+  link: https://press.uchicago.edu/ucp/books/book/distributed/C/bo3635242.html
+
 - type: edited-volume
   title: Words, Proofs and Diagrams
   authors:
