@@ -1,13 +1,14 @@
 # David Beaver — academic website
 
-The portable source of the personal academic website is this Git repository. The public GitHub Pages site is intended to serve the `master` branch from its root; the ChatGPT Site is a separate preview.
+The portable source of the personal academic website is this Git repository. The public GitHub Pages site serves the `master` branch from its root, at https://davidbeaver.net/.
 
 ## Update workflow
 
-- Edit `publications_links_cleaned.yaml` for publications and their specific topic tags. A record can carry several tags; the broader topic groups are defined in `build_site.py` and inferred for the filters, not duplicated in the data.
-- Edit `build_site.py` for the About, News, CV and books pages and general layout.
+- Edit `publications_links_cleaned.yaml` for publications and their specific topic tags. The broader topic groups are defined in `build_site.py`.
+- Edit `site_templates/home.html`, `news.html`, `projects.html` or `cv.html` in the templates directory for public content. The books and publications templates use placeholders filled from the bibliography.
+- Edit `assets/site.css` for styling, `assets/masthead.js` for the four pool crops, and replace source photos in `assets/` as appropriate (preserve attribution and licensing).
 - Regenerate and check the site using the commands below. Publication records and the downloadable CV share a single source.
-- Review on a branch; merge reviewed changes into `master` for publishing. GitHub Pages must be configured for `master`, root folder. Keep the preview in sync separately.
+- Review on a branch; merge reviewed changes into `master` for publishing. GitHub Pages is configured for `master`, root folder.
 
 ```sh
 python -m pip install PyYAML lxml reportlab
@@ -16,8 +17,8 @@ python build_cv.py publications_links_cleaned.yaml dist/cv.html
 python publish_static.py
 ```
 
-The generated `dist/` directory is the portable site. The final command mirrors the generated HTML, PDF, images and search-engine discovery files to the repository root for GitHub Pages. Do not edit the generated files directly. The `PUBLIC_SITE_URL` environment variable sets the canonical URL and sitemap origin; regenerate after a domain change.
+The generated `dist/` directory is the portable site. The final command mirrors the generated HTML, PDF, images, assets and search-engine discovery files to the repository root for GitHub Pages. Do not edit generated files directly. The `PUBLIC_SITE_URL` environment variable sets the canonical URL and sitemap origin. Older About and publication hash links are retained through redirects.
 
 ## Search visibility
 
-After launching at the canonical public URL, verify the site in Google Search Console, submit `sitemap.xml`, and request initial indexing of the home, publications and About pages. Link the new site from the author's university, Google Scholar and ORCID profiles when possible. The site uses ordinary links and static HTML so the publication list is readable without scripts; JavaScript is only needed for filtering.
+The site uses ordinary links and independently crawlable static HTML pages. JavaScript is only needed for filter controls, compatibility redirects and masthead rotation. Submit `sitemap.xml` to Google Search Console and link the site from academic profiles.
