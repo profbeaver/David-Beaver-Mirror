@@ -113,7 +113,7 @@ for i,(key,name,label,desc) in enumerate(pages):
     if key=='home':legacy='<script>if(location.hash==="#books")location.replace("books.html");else if(location.hash==="#all-publications"||location.hash.startsWith("#publication-"))location.replace("publications.html"+location.hash);</script>'
     if key=='news':legacy='<script>if(location.hash==="#current-work")location.replace("projects.html");</script>'
     cls='js all-view' if key=='publications' else 'js'
-    doc=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>David Beaver – {ESC(label)}</title>{seo}<link rel="stylesheet" href="assets/site.css?v={style_version}">{legacy}<script>document.documentElement.classList.add("{cls.replace(" ","\",\"")}");</script></head><body data-design="editorial" data-header="reflection" data-fallback-crop="{i%4}"><script src="assets/masthead.js"></script>{header}{nav}<div class="photo-band" aria-hidden="true"></div>\n{markup}'
+    doc=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>David Beaver – {ESC(label)}</title>{seo}<link rel="stylesheet" href="assets/site.css?v={style_version}">{legacy}<script>document.documentElement.classList.add("{cls.replace(" ","\",\"")}");</script></head><body data-design="editorial" data-header="reflection" data-fallback-crop="{i%4}"><script src="assets/masthead.js"></script>{header}{nav}\n{markup}'
     if key=='publications':doc+='<script src="assets/publications.js"></script>'
     doc+='</body></html>\n'
     (output if key=='home' else out/name).write_text(doc)

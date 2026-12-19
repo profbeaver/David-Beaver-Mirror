@@ -72,28 +72,33 @@ h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:1.37rem
 @media(max-width:400px){.publication{grid-template-columns:1fr;gap:3px}.book-card.featured .cover{width:92px}.book-card .cover{width:78px}.tabs{gap:5px 16px}.section-heading h2{font-size:1.6rem}}
 @media print{header{background:#fff;color:#000;border-top:0}.identity p{color:#000}body{background:#fff}.shell{max-width:none;padding:0}.about-role,.news-block.lead{border-left:0;padding-left:0}}
 
-/* Separate identity and navigation from the unlabelled photograph. */
-header{position:relative;display:block;min-height:0;padding:31px 0 12px;border:0;background:var(--paper);color:var(--ink)}
-header .identity{width:100%;text-shadow:none}
-header .identity>div{display:flex;align-items:baseline;justify-content:space-between;gap:32px;width:100%}
-header .identity h1{color:var(--ink);font-size:clamp(1.95rem,3vw,2.3rem);margin:0;white-space:nowrap;letter-spacing:-.025em}
-header .identity p{max-width:530px;text-align:right;font-size:.88rem;line-height:1.45;color:var(--muted)}
-header .editorial-masthead-break{display:none}
-nav{position:static;border-bottom:0;background:var(--paper);box-shadow:none}
-nav .tabs{margin-bottom:13px;border-bottom:1px solid var(--line);background:var(--paper)}
-.photo-band{display:block;width:calc(100% - 88px);max-width:1032px;height:clamp(190px,24vw,285px);margin:0 auto;background:url(alpine-pool.jpg) center 50% / cover no-repeat;background-color:#cdd4ce}
-body[data-header="reflection-upper"] .photo-band{background-position:center 28%}
-body[data-header="reflection-lower"] .photo-band{background-position:center 74%}
-body[data-header="reflection-gold"] .photo-band{background-position:95% 56%;background-size:145% auto}
-@media(max-width:740px){
- header{padding:24px 0 8px}
- header .identity>div{display:block}
- header .identity h1{font-size:1.9rem;margin-bottom:8px}
- header .identity p{text-align:left;font-size:.85rem}
- nav .tabs{margin-bottom:10px}
- .photo-band{width:calc(100% - 44px);height:clamp(170px,35vw,230px)}
+/* Photographic masthead: compositional crops of the supplied photographs. */
+header{position:relative;display:flex;align-items:center;min-height:224px;padding:35px 0;border-top:0;background-color:#273d42;background-size:cover;background-repeat:no-repeat;background-position:center 50%}
+header .identity{width:100%;align-items:flex-end;text-shadow:0 1px 5px #111c22a0}
+header .identity h1{font-size:clamp(2.5rem,5vw,3.55rem);color:#fff;margin-bottom:12px}
+header .identity p{max-width:570px;color:#f5f4ed;font-size:1rem}
+header .scholar-link{color:#fff;border-bottom-color:#ffffffa8}
+@media(max-width:740px){header{min-height:192px;padding:29px 0}header .identity{display:block}header .identity h1{font-size:2.55rem}header .identity p{font-size:.92rem}header .scholar-link{margin-top:12px}}
+@media print{header{background:#fff!important;min-height:auto;text-shadow:none!important;padding:0}header .identity{text-shadow:none}header .identity h1,header .identity p,header .scholar-link{color:#000}}
+
+
+/* Reuse the same photograph at four distinct positions and scales. */
+body[data-header^="reflection"] header{
+ --pool-shade:linear-gradient(90deg,rgba(17,30,35,.68) 0%,rgba(17,30,35,.52) 29%,rgba(17,30,35,.36) 43%,rgba(17,30,35,.04) 62%,rgba(17,30,35,0) 84%,rgba(17,30,35,.38) 100%);
+ background-image:var(--pool-shade),url(alpine-pool.jpg);
+ background-position:center,center 50%;background-size:cover,cover;
 }
-@media print{header{background:#fff!important;padding:0}header .identity>div{display:block}header .identity h1,header .identity p{color:#000}.photo-band{display:none}}
+body[data-header="reflection-upper"] header{background-position:center,center 28%}
+body[data-header="reflection-lower"] header{background-position:center,center 74%}
+body[data-header="reflection-gold"] header{background-position:center,95% 56%;background-size:cover,145% auto}
+body[data-header^="reflection"] header .identity{text-shadow:0 1px 3px #111c22d0,0 0 12px #111c2280}
+@media(max-width:950px){
+ body[data-header^="reflection"] header{--pool-shade:linear-gradient(90deg,rgba(17,30,35,.72) 0%,rgba(17,30,35,.55) 42%,rgba(17,30,35,.10) 78%,rgba(17,30,35,.38) 100%);}
+}
+@media(max-width:740px){
+ body[data-header^="reflection"] header{--pool-shade:linear-gradient(90deg,rgba(17,30,35,.76) 0%,rgba(17,30,35,.51) 56%,rgba(17,30,35,.24) 100%);}
+}
+@media print{body[data-header^="reflection"] header .identity{text-shadow:none!important}}
 
 /* Review interface only; not part of either public design. */
 .review-controls{position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 14px;padding:8px 16px;background:#edf0f2;color:#253342;border-bottom:1px solid #cbd3d9;font:12px/1.35 system-ui,sans-serif}
