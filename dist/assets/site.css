@@ -81,19 +81,19 @@ header .identity p{max-width:530px;text-align:right;font-size:.88rem;line-height
 header .editorial-masthead-break{display:none}
 nav{position:static;border-bottom:0;background:var(--paper);box-shadow:none}
 nav .tabs{margin-bottom:13px;border-bottom:1px solid var(--line);background:var(--paper)}
-nav::after{content:"";display:block;width:calc(100% - 88px);max-width:1032px;height:clamp(190px,24vw,285px);margin:0 auto;background:url(alpine-pool.jpg) center 50% / cover no-repeat;background-color:#cdd4ce}
-body[data-header="reflection-upper"] nav::after{background-position:center 28%}
-body[data-header="reflection-lower"] nav::after{background-position:center 74%}
-body[data-header="reflection-gold"] nav::after{background-position:95% 56%;background-size:145% auto}
+.photo-band{display:block;width:calc(100% - 88px);max-width:1032px;height:clamp(190px,24vw,285px);margin:0 auto;background:url(alpine-pool.jpg) center 50% / cover no-repeat;background-color:#cdd4ce}
+body[data-header="reflection-upper"] .photo-band{background-position:center 28%}
+body[data-header="reflection-lower"] .photo-band{background-position:center 74%}
+body[data-header="reflection-gold"] .photo-band{background-position:95% 56%;background-size:145% auto}
 @media(max-width:740px){
  header{padding:24px 0 8px}
  header .identity>div{display:block}
  header .identity h1{font-size:1.9rem;margin-bottom:8px}
  header .identity p{text-align:left;font-size:.85rem}
  nav .tabs{margin-bottom:10px}
- nav::after{width:calc(100% - 44px);height:clamp(170px,35vw,230px)}
+ .photo-band{width:calc(100% - 44px);height:clamp(170px,35vw,230px)}
 }
-@media print{header{background:#fff!important;padding:0}header .identity>div{display:block}header .identity h1,header .identity p{color:#000}nav::after{display:none}}
+@media print{header{background:#fff!important;padding:0}header .identity>div{display:block}header .identity h1,header .identity p{color:#000}.photo-band{display:none}}
 
 /* Review interface only; not part of either public design. */
 .review-controls{position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 14px;padding:8px 16px;background:#edf0f2;color:#253342;border-bottom:1px solid #cbd3d9;font:12px/1.35 system-ui,sans-serif}

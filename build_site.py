@@ -5,7 +5,7 @@ Also writes about.html, news.html and cv.html in the same directory.
 Run build_cv.py after this script to regenerate the downloadable CV.
 Requires PyYAML (build time only). No JavaScript or network dependency for reading the list.
 """
-import html, sys, json, os, re
+import html, sys, json, os, re, hashlib
 from pathlib import Path
 from urllib.parse import urlparse
 import yaml
@@ -99,6 +99,7 @@ pages=[
 ]
 subs={'BOOK_CARDS':book_html,'EDITED_CARDS':edited_html,'TYPE_OPTIONS':options([(x,labels.get(x,x)) for x in types]),'THEME_OPTIONS':grouped_options(),'YEAR_OPTIONS':options([(x,x) for x in years]),'PUBLICATION_COUNT':str(len(data)),'PUBLICATIONS':''.join(pubcard(p,i) for i,p in enumerate(ordered,1))}
 header=(templates/'header.html').read_text()
+style_version=hashlib.sha256((root/'assets/site.css').read_bytes()).hexdigest()[:12]
 for i,(key,name,label,desc) in enumerate(pages):
     markup=(templates/f'{key}.html').read_text()
     for k,v in subs.items():markup=markup.replace('{{'+k+'}}',v)
@@ -112,7 +113,7 @@ for i,(key,name,label,desc) in enumerate(pages):
     if key=='home':legacy='<script>if(location.hash==="#books")location.replace("books.html");else if(location.hash==="#all-publications"||location.hash.startsWith("#publication-"))location.replace("publications.html"+location.hash);</script>'
     if key=='news':legacy='<script>if(location.hash==="#current-work")location.replace("projects.html");</script>'
     cls='js all-view' if key=='publications' else 'js'
-    doc=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>David Beaver – {ESC(label)}</title>{seo}<link rel="stylesheet" href="assets/site.css">{legacy}<script>document.documentElement.classList.add("{cls.replace(" ","\",\"")}");</script></head><body data-design="editorial" data-header="reflection" data-fallback-crop="{i%4}"><script src="assets/masthead.js"></script>{header}{nav}\n{markup}'
+    doc=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>David Beaver – {ESC(label)}</title>{seo}<link rel="stylesheet" href="assets/site.css?v={style_version}">{legacy}<script>document.documentElement.classList.add("{cls.replace(" ","\",\"")}");</script></head><body data-design="editorial" data-header="reflection" data-fallback-crop="{i%4}"><script src="assets/masthead.js"></script>{header}{nav}<div class="photo-band" aria-hidden="true"></div>\n{markup}'
     if key=='publications':doc+='<script src="assets/publications.js"></script>'
     doc+='</body></html>\n'
     (output if key=='home' else out/name).write_text(doc)
